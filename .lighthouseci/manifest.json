@@ -1,0 +1,50 @@
+[
+  {
+    "url": "http://localhost:3001/",
+    "isRepresentativeRun": true,
+    "htmlPath": "/home/runner/work/ai-for-developers-project-387/ai-for-developers-project-387/.lighthouseci/localhost--2026_08_09_01_19_04.report.html",
+    "jsonPath": "/home/runner/work/ai-for-developers-project-387/ai-for-developers-project-387/.lighthouseci/localhost--2026_08_09_01_19_04.report.json",
+    "summary": {
+      "performance": 0.48,
+      "accessibility": 0.94,
+      "best-practices": 1,
+      "seo": 0.82
+    }
+  },
+  {
+    "url": "http://localhost:3001/booking",
+    "isRepresentativeRun": true,
+    "htmlPath": "/home/runner/work/ai-for-developers-project-387/ai-for-developers-project-387/.lighthouseci/localhost-booking-2026_08_09_01_19_18.report.html",
+    "jsonPath": "/home/runner/work/ai-for-developers-project-387/ai-for-developers-project-387/.lighthouseci/localhost-booking-2026_08_09_01_19_18.report.json",
+    "summary": {
+      "performance": 0.51,
+      "accessibility": 0.96,
+      "best-practices": 1,
+      "seo": 0.82
+    }
+  },
+  {
+    "url": "http://localhost:3001/owner",
+    "isRepresentativeRun": true,
+    "htmlPath": "/home/runner/work/ai-for-developers-project-387/ai-for-developers-project-387/.lighthouseci/localhost-owner-2026_08_09_01_19_30.report.html",
+    "jsonPath": "/home/runner/work/ai-for-developers-project-387/ai-for-developers-project-387/.lighthouseci/localhost-owner-2026_08_09_01_19_30.report.json",
+    "summary": {
+      "performance": 0.41,
+      "accessibility": 0.93,
+      "best-practices": 1,
+      "seo": 0.82
+    }
+  },
+  {
+    "url": "http://localhost:3001/owner/event-types",
+    "isRepresentativeRun": true,
+    "htmlPath": "/home/runner/work/ai-for-developers-project-387/ai-for-developers-project-387/.lighthouseci/localhost-owner_event_types-2026_08_09_01_19_42.report.html",
+    "jsonPath": "/home/runner/work/ai-for-developers-project-387/ai-for-developers-project-387/.lighthouseci/localhost-owner_event_types-2026_08_09_01_19_42.report.json",
+    "summary": {
+      "performance": 0.46,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 0.73
+    }
+  }
+]
